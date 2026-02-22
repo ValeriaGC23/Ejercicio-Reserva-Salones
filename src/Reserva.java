@@ -49,7 +49,6 @@ public class Reserva {
     }
 
     public boolean seCruzaCon(Reserva reserva) throws FechaInvalidaException, HorarioInvalidoException {
-        if()
     }
 
     @Override
